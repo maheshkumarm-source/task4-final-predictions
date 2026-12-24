@@ -1,0 +1,38 @@
+
+CUSTOMER CHURN PREDICTION - FINAL REPORT
+
+Problem:
+The objective is to predict customers who are
+likely to discontinue telecom services.
+
+Data:
+The Telco Customer Churn dataset contains
+7043 customer records.
+80% of the data was used for training and
+20% was reserved for final testing.
+
+Method:
+Missing values were handled using imputation.
+Categorical features were encoded using
+OneHotEncoder. A Random Forest classifier
+with balanced class weights was trained.
+
+Results:
+ROC-AUC: 0.8225
+F1 Score: 0.5822
+
+Confusion Matrix:
+True Negatives: 844
+False Positives: 191
+False Negatives: 142
+True Positives: 232
+
+Limitations:
+The model depends on historical customer data.
+Customer behaviour may change over time.
+New customer predictions use simulated records.
+
+Recommendations:
+Identify customers with high churn probability
+and provide targeted retention offers.
+Monitor and update the model regularly.

@@ -1,0 +1,6 @@
+gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges
+Male,0,No,No,2,No,No phone service,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,90,180
+Male,0,Yes,Yes,12,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,75,900
+Male,0,Yes,Yes,24,No,No phone service,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Mailed check,60,1440
+Female,0,Yes,No,48,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),45,2160
+Male,0,Yes,Yes,60,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,30,1800
